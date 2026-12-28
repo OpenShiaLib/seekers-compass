@@ -32,16 +32,44 @@ It is **not** approval of the content, a recommendation to believe or act on it,
 | Paragraphs | 444 |
 | Footnote references | 46 |
 | Words | 14,942 |
-| Languages in this repository | `fa` |
+| Languages in this repository | `ar`, `en`, `es`, `fa`, `fr`, `hi`, `id`, `ja`, `pt`, `ru`, `ur`, `zh` |
 
 Numbers are counted from `content/fa/book.json`, the single source of truth for every build.
+
+## Translations
+
+- `ar` (Arabic) — on branch `lang/ar`
+- `en` (English) — on branch `main`
+- `es` (Spanish) — on branch `lang/es`
+- `fr` (French) — on branch `lang/fr`
+- `hi` (Hindi) — on branch `lang/hi`
+- `id` (Indonesian) — on branch `lang/id`
+- `ja` (Japanese) — on branch `lang/ja`
+- `pt` (Portuguese) — on branch `lang/pt`
+- `ru` (Russian) — on branch `lang/ru`
+- `ur` (Urdu) — on branch `lang/ur`
+- `zh` (Chinese) — on branch `lang/zh`
+
+Languages that are not translated yet appear on the site as an explicit "not translated yet" page rather than falling back to the source text.
 
 ## Downloads
 
 Pre-built binaries are published to GitHub Releases ([`latest-exports`](https://github.com/OpenShiaLib/seekers-compass/releases/latest)):
 
-- **EPUB 3:** [`seekers-compass-fa.epub`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-fa.epub)
-- **Print PDF:** [`seekers-compass-fa.pdf`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-fa.pdf)
+| Lang | EPUB 3 | Print PDF | Read online |
+|---|---|---|---|
+| `fa` (source) | [`seekers-compass-fa.epub`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-fa.epub) | [`seekers-compass-fa.pdf`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-fa.pdf) | [fa](https://OpenShiaLib.github.io/seekers-compass/fa/) |
+| `en` | [`seekers-compass-en.epub`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-en.epub) | [`seekers-compass-en.pdf`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-en.pdf) | [en](https://OpenShiaLib.github.io/seekers-compass/en/) |
+| `ar` | [`seekers-compass-ar.epub`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-ar.epub) | [`seekers-compass-ar.pdf`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-ar.pdf) | [ar](https://OpenShiaLib.github.io/seekers-compass/ar/) |
+| `ur` | [`seekers-compass-ur.epub`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-ur.epub) | [`seekers-compass-ur.pdf`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-ur.pdf) | [ur](https://OpenShiaLib.github.io/seekers-compass/ur/) |
+| `fr` | [`seekers-compass-fr.epub`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-fr.epub) | [`seekers-compass-fr.pdf`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-fr.pdf) | [fr](https://OpenShiaLib.github.io/seekers-compass/fr/) |
+| `es` | [`seekers-compass-es.epub`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-es.epub) | [`seekers-compass-es.pdf`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-es.pdf) | [es](https://OpenShiaLib.github.io/seekers-compass/es/) |
+| `pt` | [`seekers-compass-pt.epub`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-pt.epub) | [`seekers-compass-pt.pdf`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-pt.pdf) | [pt](https://OpenShiaLib.github.io/seekers-compass/pt/) |
+| `ru` | [`seekers-compass-ru.epub`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-ru.epub) | [`seekers-compass-ru.pdf`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-ru.pdf) | [ru](https://OpenShiaLib.github.io/seekers-compass/ru/) |
+| `zh` | [`seekers-compass-zh.epub`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-zh.epub) | [`seekers-compass-zh.pdf`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-zh.pdf) | [zh](https://OpenShiaLib.github.io/seekers-compass/zh/) |
+| `hi` | [`seekers-compass-hi.epub`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-hi.epub) | [`seekers-compass-hi.pdf`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-hi.pdf) | [hi](https://OpenShiaLib.github.io/seekers-compass/hi/) |
+| `ja` | [`seekers-compass-ja.epub`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-ja.epub) | [`seekers-compass-ja.pdf`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-ja.pdf) | [ja](https://OpenShiaLib.github.io/seekers-compass/ja/) |
+| `id` | [`seekers-compass-id.epub`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-id.epub) | [`seekers-compass-id.pdf`](https://github.com/OpenShiaLib/seekers-compass/releases/latest/download/seekers-compass-id.pdf) | [id](https://OpenShiaLib.github.io/seekers-compass/id/) |
 
 ## Builds
 

@@ -19,7 +19,7 @@ outputs:
   web: published
   pdf: published
   epub: published
-  translations: pending
+  translations: published
 provenance:
   origin: "Independent"
   collection_note: "Independent Persian introductory narrative edition (distinct from Ghaemiyeh and Tarid collections)."
