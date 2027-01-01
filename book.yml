@@ -14,7 +14,7 @@ status: published
 source_frozen: true
 canonical_baseline: "canonical-v1"
 frozen_at: "2026-12-28"
-canonical_fingerprint: "ca01e79822be970134315d8d35b0f556282aab84f2a8dee61a052d1d9c631509"
+canonical_fingerprint: "a0bbbe1fc8cbe577d1f7c0bf5a6662b37e9b159186605f6e1e6b11153e84e425"
 outputs:
   web: published
   pdf: published
